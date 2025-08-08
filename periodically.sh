@@ -3,7 +3,7 @@
 sh ./init_rg.sh
 
 # 数据库连接配置
-MYSQL_CMD="mysql -h tidb-1-peer -u us1 -p1234 -D test -P 4000"
+MYSQL_CMD="mysql -h 10.2.12.57 -u us1 -p1234 -D test -P 32682"
 # cost 40K RU
 # LOW_SQL="set tidb_isolation_read_engines = 'tiflash'; set @@tidb_enforce_mpp=1; explain analyze select count(1) from lineitem;"
 # cost 127 RU

@@ -5,9 +5,9 @@ sh ./init_rg.sh
 # 启动三个 mysql 连接, 并发跑高负载查询
 
 # 数据库连接配置
-MYSQL_CMD1="mysql -h tidb-1-peer -u us1 -p1234 -D test -P 4000"
-MYSQL_CMD2="mysql -h tidb-1-peer -u us2 -p1234 -D test -P 4000"
-MYSQL_CMD3="mysql -h tidb-1-peer -u us3 -p1234 -D test -P 4000"
+MYSQL_CMD1="mysql -h 10.2.12.57 -u us1 -p1234 -D test -P 32682"
+MYSQL_CMD2="mysql -h 10.2.12.57 -u us2 -p1234 -D test -P 32682"
+MYSQL_CMD3="mysql -h 10.2.12.57 -u us3 -p1234 -D test -P 32682"
 
 # 高负载SQL（请确保SQL语句完整且正确）
 HIGH_SQL="set tidb_isolation_read_engines = 'tiflash'; set @@tidb_enforce_mpp=1; explain analyze select l_returnflag, l_linestatus, sum(l_quantity) as sum_qty from lineitem group by l_returnflag, l_linestatus;"

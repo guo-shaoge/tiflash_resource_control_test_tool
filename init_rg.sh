@@ -1,5 +1,5 @@
 #!/bin/bash
-MYSQL_CMD="mysql -h tidb-1-peer -u root -D test -P 4000"
+MYSQL_CMD="mysql -h 10.2.12.57 -u root -D test -P 32682"
 
 $MYSQL_CMD -e "drop user if exists us1, us2, us3;"
 $MYSQL_CMD -e "drop resource group if exists rgs1;"
